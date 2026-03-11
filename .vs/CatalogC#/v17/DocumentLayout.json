@@ -1,0 +1,383 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|d:\\anul 2 sem 2\\poo\\catalogc#\\catalogc#\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\formdisciplina.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\formdisciplina.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\formnote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\formnote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\formnote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\formnote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\formdisciplina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\formdisciplina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\formdisciplina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\formdisciplina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\formstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\formstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\formstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\formstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\formdisciplina.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\formdisciplina.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\dataaccesslayer\\notadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\dataaccesslayer\\notadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\dataaccesslayer\\disciplinadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\dataaccesslayer\\disciplinadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\dataaccesslayer\\studentdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\dataaccesslayer\\studentdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\models\\nota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\models\\nota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\models\\disciplina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\models\\disciplina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\formnote.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\formnote.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\formstudent.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\formstudent.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|D:\\Anul 2 Sem 2\\POO\\CatalogC#\\catalogc#\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{8343F6F3-2F59-4F69-B797-D769257ABA0A}|CatalogC#\\CatalogC#.csproj|solutionrelative:catalogc#\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\Form1.Designer.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\Form1.Designer.cs",
+              "RelativeToolTip": "CatalogC#\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T16:50:34.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormNote.cs [Design]",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormNote.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\FormNote.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormNote.cs [Design]",
+              "RelativeToolTip": "CatalogC#\\FormNote.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T16:12:14.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormNote.cs",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormNote.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\FormNote.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormNote.cs",
+              "RelativeToolTip": "CatalogC#\\FormNote.cs",
+              "ViewState": "AgIAAFABAAAAAAAAAAAAAGwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T09:14:39.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\Program.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\Program.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\Program.cs",
+              "RelativeToolTip": "CatalogC#\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T14:34:17.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\Form1.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\Form1.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\Form1.cs [Design]",
+              "RelativeToolTip": "CatalogC#\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T13:39:43.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\Form1.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\Form1.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\Form1.cs",
+              "RelativeToolTip": "CatalogC#\\Form1.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T14:21:40.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormDisciplina.Designer.cs",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormDisciplina.Designer.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\FormDisciplina.Designer.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormDisciplina.Designer.cs",
+              "RelativeToolTip": "CatalogC#\\FormDisciplina.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T16:23:23.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormDisciplina.cs",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormDisciplina.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\FormDisciplina.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormDisciplina.cs",
+              "RelativeToolTip": "CatalogC#\\FormDisciplina.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAQwL0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T16:06:26.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormDisciplina.cs [Design]",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormDisciplina.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\FormDisciplina.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormDisciplina.cs [Design]",
+              "RelativeToolTip": "CatalogC#\\FormDisciplina.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T15:55:11.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormStudent.cs",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormStudent.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\FormStudent.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormStudent.cs",
+              "RelativeToolTip": "CatalogC#\\FormStudent.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAQwMoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T15:23:04.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormStudent.cs [Design]",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormStudent.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\FormStudent.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormStudent.cs [Design]",
+              "RelativeToolTip": "CatalogC#\\FormStudent.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T15:19:49.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormMain.cs",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormMain.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\FormMain.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormMain.cs",
+              "RelativeToolTip": "CatalogC#\\FormMain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T09:42:33.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormMain.cs [Design]",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormMain.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\FormMain.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormMain.cs [Design]",
+              "RelativeToolTip": "CatalogC#\\FormMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T09:31:26.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormDisciplina.resx",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormDisciplina.resx",
+              "RelativeDocumentMoniker": "CatalogC#\\FormDisciplina.resx",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormDisciplina.resx",
+              "RelativeToolTip": "CatalogC#\\FormDisciplina.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-06-06T16:23:26.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Nota.cs",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\Models\\Nota.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\Models\\Nota.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\Models\\Nota.cs",
+              "RelativeToolTip": "CatalogC#\\Models\\Nota.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T16:12:23.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Disciplina.cs",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\Models\\Disciplina.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\Models\\Disciplina.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\Models\\Disciplina.cs",
+              "RelativeToolTip": "CatalogC#\\Models\\Disciplina.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T15:55:45.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\Models\\Student.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\Models\\Student.cs",
+              "RelativeToolTip": "CatalogC#\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T14:47:15.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StudentDAL.cs",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\DataAccessLayer\\StudentDAL.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\DataAccessLayer\\StudentDAL.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\DataAccessLayer\\StudentDAL.cs",
+              "RelativeToolTip": "CatalogC#\\DataAccessLayer\\StudentDAL.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAQwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T14:50:07.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DisciplinaDAL.cs",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\DataAccessLayer\\DisciplinaDAL.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\DataAccessLayer\\DisciplinaDAL.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\DataAccessLayer\\DisciplinaDAL.cs",
+              "RelativeToolTip": "CatalogC#\\DataAccessLayer\\DisciplinaDAL.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAUwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T15:56:31.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NotaDAL.cs",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\DataAccessLayer\\NotaDAL.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\DataAccessLayer\\NotaDAL.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\DataAccessLayer\\NotaDAL.cs",
+              "RelativeToolTip": "CatalogC#\\DataAccessLayer\\NotaDAL.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAQwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T16:14:13.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FormNote.Designer.cs",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormNote.Designer.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\FormNote.Designer.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormNote.Designer.cs",
+              "RelativeToolTip": "CatalogC#\\FormNote.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T09:09:38.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FormStudent.Designer.cs",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormStudent.Designer.cs",
+              "RelativeDocumentMoniker": "CatalogC#\\FormStudent.Designer.cs",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\FormStudent.Designer.cs",
+              "RelativeToolTip": "CatalogC#\\FormStudent.Designer.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAuwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T15:29:18.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\packages.config",
+              "RelativeDocumentMoniker": "CatalogC#\\packages.config",
+              "ToolTip": "D:\\Anul 2 Sem 2\\POO\\CatalogC#\\CatalogC#\\packages.config",
+              "RelativeToolTip": "CatalogC#\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-06-04T13:45:05.925Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
